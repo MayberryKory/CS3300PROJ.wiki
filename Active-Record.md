@@ -16,7 +16,13 @@ Django models, based on the Active Record pattern, allow you to:
 
 In a Django project, models serve as the Active Record entities. They are defined in Python code, and Django's ORM handles the translation of Python code into SQL queries, making database interactions seamless. Here's how you can define a simple Django model:
 
-[Python code example for defining a Product model]
+```python
+from django.db import models
+
+class Product(models.Model):
+    name = models.CharField(max_length=100)
+    price = models.DecimalField(max_digits=5, decimal_places=2)
+    description = models.TextField()```
 
 In this example, the Product class is a Django model, and it represents a table in the database. Each attribute in the model corresponds to a column in the database table.
 
