@@ -74,7 +74,7 @@ Before you start using or contributing to Shop Nest, make sure you have the nece
 
 5. Log in to the admin panel at `http://127.0.0.1:8000/admin/` to manage stores, products, and users.
 
-For detailed information on the project structure, API documentation, and contribution guidelines, please refer to our [Developer Wiki](/docs/README.md).
+For detailed information on the project structure, API documentation, and contribution guidelines, please refer to our Developer Wiki.
 
 
 
