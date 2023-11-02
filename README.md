@@ -17,7 +17,7 @@ Shop Nest is an open-source Django-based grocery aggregator application that bri
 
 - **Personalized Shopping**: Users will be able to set preferences to receive personalized product recommendations based on their shopping history and preferences.
 
-- ** Recipe Integration**: Users can create recipes and will be able to see the lowest cost store to shop at based on the ingredients they add. 
+- **Recipe Integration**: Users can create recipes and will be able to see the lowest cost store to shop at based on the ingredients they add. 
 
 - **User-Friendly Interface**: The application offers an intuitive and user-friendly interface for both customers and store owners.
 
