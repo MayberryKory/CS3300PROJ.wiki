@@ -27,3 +27,27 @@ STATIC_URL = '/static/'
 # Define the directory where your static files are stored.
 STATICFILES_DIRS = [
     os.path.join(BASE_DIR,
+```
+
+### 3. Integrating Bootstrap
+You can integrate Bootstrap in your Django templates by including the Bootstrap CSS and JavaScript in the <head> section of your HTML template. For example:
+
+```html
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- Include Bootstrap CSS -->
+    <link rel="stylesheet" type="text/css" href="{% static 'css/bootstrap.min.css' %}">
+
+    <!-- Your other head content -->
+</head>
+<body>
+    <!-- Your HTML content -->
+    
+    <!-- Include Bootstrap JavaScript -->
+    <script src="{% static 'js/bootstrap.min.js' %}"></script>
+</body>
+</html>
+```
