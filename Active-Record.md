@@ -22,7 +22,8 @@ from django.db import models
 class Product(models.Model):
     name = models.CharField(max_length=100)
     price = models.DecimalField(max_digits=5, decimal_places=2)
-    description = models.TextField()```
+    description = models.TextField()
+```
 
 In this example, the Product class is a Django model, and it represents a table in the database. Each attribute in the model corresponds to a column in the database table.
 
