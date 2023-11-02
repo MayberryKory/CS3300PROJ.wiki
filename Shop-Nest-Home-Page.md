@@ -1,6 +1,6 @@
 # Shop Nest - Grocery Aggregator Application
 
-Welcome to the Shop Nest Developer Wiki, your comprehensive resource for all things related to our grocery aggregator application. Here, you'll find detailed documentation, code snippets, and guidelines to help you understand and contribute to the project.
+Welcome to the Shop Nest Developer Wiki, your comprehensive resource for all things related to my grocery aggregator application. Here, you'll find detailed documentation, code snippets, and guidelines to help you understand and contribute to the project.
 
 ## Table of Contents
 
@@ -14,7 +14,7 @@ Welcome to the Shop Nest Developer Wiki, your comprehensive resource for all thi
 
 ## Project Overview
 
-Shop Nest is a Django-based grocery aggregator application that brings together local grocery stores, supermarkets, and specialty shops to provide a convenient and diverse grocery shopping experience. It aims to simplify the process of finding, ordering, and receiving groceries from various stores in a single platform.
+Shop Nest is a Django-based grocery aggregator application that will bring together local grocery stores, supermarkets, and specialty shops to provide a convenient and diverse grocery shopping experience. It aims to simplify the process of finding the best prices on the groceries users need from various stores in a single platform.
 
 ## Getting Started
 
