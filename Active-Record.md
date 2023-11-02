@@ -31,9 +31,10 @@ In this example, the Product class is a Django model, and it represents a table 
 
 Django models provide a set of methods for common database operations:
 
-* Querying: You can retrieve records from the database using the objects manager, which comes built-in with every Django model.
+
 
 * Creating: You can create new records by instantiating a model object and then saving it to the database.
+* Reading/ Querying: You can retrieve records from the database using the objects manager, which comes built-in with every Django model.
 
 * Updating: To modify existing records, you can retrieve them, update their attributes, and then save the changes.
 
