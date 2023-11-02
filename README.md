@@ -28,9 +28,9 @@ Before you start using or contributing to Shop Nest, make sure you have the nece
 
 ### Prerequisites
 
-- Python 3.x
-- Django
-- PostgreSQL (or your preferred database)
+- Python 3.11
+- Django 4.2.6
+- SQLite
 - Virtual environment (recommended)
 
 ### Installation
