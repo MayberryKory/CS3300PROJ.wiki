@@ -20,7 +20,7 @@ Shop Nest is a Django-based grocery aggregator application that brings together 
 
 If you are new to the Shop Nest project, start by familiarizing yourself with the following resources:
 
-- [Project README](/docs/README.md): An introduction to the project, its goals, and how to set it up.
+- [Project README](MayberryKory/CS3300PROJ/wiki/README): An introduction to the project, its goals, and how to set it up.
 
 - [Quick Start Guide](/docs/quick-start.md): A step-by-step guide to get the project up and running on your local machine.
 
