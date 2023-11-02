@@ -20,29 +20,29 @@ Shop Nest is a Django-based grocery aggregator application that brings together 
 
 If you are new to the Shop Nest project, start by familiarizing yourself with the following resources:
 
-- [Project README](/wiki/README): An introduction to the project, its goals, and how to set it up.
+- Project README): An introduction to the project, its goals, and how to set it up.
 
-- [Quick Start Guide](/docs/quick-start.md): A step-by-step guide to get the project up and running on your local machine.
+- Quick Start Guide: A step-by-step guide to get the project up and running on your local machine.
 
 ## Development Environment Setup
 
 To start developing for Shop Nest, you'll need to set up your development environment. Follow the guides below to configure your system:
 
-- [Setting up the Development Environment](/docs/setup-environment.md): Learn how to install the necessary dependencies and tools.
+-Setting up the Development Environment: Learn how to install the necessary dependencies and tools.
 
-- [Database Setup](/docs/database-setup.md): Instructions for configuring the database.
+- Database Setup: Instructions for configuring the database.
 
 ## Architecture
 
 Understand the project's architecture and key components:
 
-- [Project Structure](/docs/project-structure.md): An overview of the directory structure and the purpose of each component.
+- Project Structure: An overview of the directory structure and the purpose of each component.
 
-- [Database Schema](/docs/database-schema.md): Details about the database schema and data models used in Shop Nest.
+- Database Schema: Details about the database schema and data models used in Shop Nest.
 
 ## API Documentation
 
-- [API Reference](/docs/api-reference.md): Detailed information about the Shop Nest API, endpoints, and authentication methods.
+- API Reference: Detailed information about the Shop Nest API, endpoints, and authentication methods.
 
 
 
